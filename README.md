@@ -42,12 +42,10 @@ python3 -m unittest discover -s tests -v
 6. JSON loading validates data before the CLI replaces its active team and fixture lists.
 7. The champion is announced only when all fixtures are played.
 
-## AI learning log
+## AI Learning Log
 
-Complete this section honestly with the AI assistance you used and what you personally reviewed or changed.
-
-- AI tool used:
-- What I asked it to help explain or review:
-- Concepts I learned:
-- Changes I made myself:
-- Parts I can explain during the project defence:
+- **AI tool used:** ChatGPT (OpenAI).
+- **What I asked it to help explain or review:** Python dictionaries, data structures, object mutation and copying, round-robin fixture generation, team and fixture identification, league table calculations, JSON persistence, validation, and automated testing.
+- **Concepts I learned:** Managing tournament data with Python dictionaries and lists, generating unique fixtures, calculating standings from match results, validating user input, preserving data integrity, and testing application functionality.
+- **Changes I made myself:** I worked through the implementation of the tournament management features, tested the application, investigated errors, and applied corrections during development.
+- **Parts I can explain during the project defence:** Team registration, unique IDs, fixture generation, result recording, league standings, ranking rules, JSON storage, data validation, and automated testing.
